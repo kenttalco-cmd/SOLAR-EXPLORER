@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <login class="login-box">
+        
+        <h2>Login</h2>
+
+        <input type="text" id="username" placeholder="Username">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+
+    </login>
+
+    <script>
+        function login() {
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            if (username === "john alen pintor de juan" && password === "1234") {
+                window.location.href = "MY WEBSITE.html";
+            } else {
+                document.getElementById("message").innerHTML =
+                    "Incorrect username or password.";
+            }
+        }
+    </script>
+
+</body>
+</html>
